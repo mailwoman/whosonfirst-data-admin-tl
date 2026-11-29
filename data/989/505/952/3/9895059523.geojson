@@ -9,6 +9,18 @@
     "geom:bbox":"125.52324,-8.71875,125.52324,-8.71875",
     "geom:latitude":-8.71875,
     "geom:longitude":125.52324,
+    "gn:admin1_code":"AL",
+    "gn:asciiname":"Casemu",
+    "gn:country_code":"TL",
+    "gn:dem":1101,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11761165,
+    "gn:latitude":-8.71875,
+    "gn:longitude":125.52324,
+    "gn:modification_date":"2017-11-10",
+    "gn:name":"Casemu",
+    "gn:timezone":"Asia/Dili",
     "iso:country":"TL",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85678957 (Aileu), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11761165: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11761165"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895059523,
-    "wof:lastmodified":1795735210,
+    "wof:lastmodified":1795933185,
     "wof:name":"Casemu",
     "wof:parent_id":85678957,
     "wof:placetype":"locality",

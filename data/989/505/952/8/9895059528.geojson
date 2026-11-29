@@ -9,6 +9,20 @@
     "geom:bbox":"125.63743,-8.62036,125.63743,-8.62036",
     "geom:latitude":-8.62036,
     "geom:longitude":125.63743,
+    "gn:admin1_code":"AL",
+    "gn:admin2_code":"203",
+    "gn:asciiname":"Lerolisa",
+    "gn:country_code":"TL",
+    "gn:dem":1089,
+    "gn:elevation":1109,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11856533,
+    "gn:latitude":-8.62036,
+    "gn:longitude":125.63743,
+    "gn:modification_date":"2018-04-17",
+    "gn:name":"Lerolisa",
+    "gn:timezone":"Asia/Dili",
     "iso:country":"TL",
     "mailwoman:sources":[
         {
@@ -29,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85678957 (Aileu), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11856533: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11856533"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +72,7 @@
         }
     ],
     "wof:id":9895059528,
-    "wof:lastmodified":1795735210,
+    "wof:lastmodified":1795933185,
     "wof:name":"Lerolisa",
     "wof:parent_id":85678957,
     "wof:placetype":"locality",
