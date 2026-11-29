@@ -9,6 +9,20 @@
     "geom:bbox":"125.7391,-8.67172,125.7391,-8.67172",
     "geom:latitude":-8.67172,
     "geom:longitude":125.7391,
+    "gn:admin1_code":"AL",
+    "gn:admin2_code":"203",
+    "gn:asciiname":"Kaitasu",
+    "gn:country_code":"TL",
+    "gn:dem":1065,
+    "gn:elevation":1077,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11856534,
+    "gn:latitude":-8.67172,
+    "gn:longitude":125.7391,
+    "gn:modification_date":"2018-04-17",
+    "gn:name":"Kaitasu",
+    "gn:timezone":"Asia/Dili",
     "iso:country":"TL",
     "mailwoman:sources":[
         {
@@ -29,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85678957 (Aileu), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11856534: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11856534"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +72,7 @@
         }
     ],
     "wof:id":9895059529,
-    "wof:lastmodified":1795735210,
+    "wof:lastmodified":1795933185,
     "wof:name":"Kaitasu",
     "wof:parent_id":85678957,
     "wof:placetype":"locality",

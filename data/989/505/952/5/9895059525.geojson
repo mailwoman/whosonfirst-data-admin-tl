@@ -9,6 +9,18 @@
     "geom:bbox":"125.60384,-8.60103,125.60384,-8.60103",
     "geom:latitude":-8.60103,
     "geom:longitude":125.60384,
+    "gn:admin1_code":"DI",
+    "gn:asciiname":"Sahurai",
+    "gn:country_code":"TL",
+    "gn:dem":687,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11767441,
+    "gn:latitude":-8.60103,
+    "gn:longitude":125.60384,
+    "gn:modification_date":"2017-11-10",
+    "gn:name":"Sahurai",
+    "gn:timezone":"Asia/Dili",
     "iso:country":"TL",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85678943 (Dili), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11767441: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11767441"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895059525,
-    "wof:lastmodified":1795735210,
+    "wof:lastmodified":1795933185,
     "wof:name":"Sahurai",
     "wof:parent_id":85678943,
     "wof:placetype":"locality",

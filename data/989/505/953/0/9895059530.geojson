@@ -9,6 +9,19 @@
     "geom:bbox":"125.76306,-8.61611,125.76306,-8.61611",
     "geom:latitude":-8.61611,
     "geom:longitude":125.76306,
+    "gn:admin1_code":"AL",
+    "gn:admin2_code":"203",
+    "gn:asciiname":"Dasilelo",
+    "gn:country_code":"TL",
+    "gn:dem":1083,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11856535,
+    "gn:latitude":-8.61611,
+    "gn:longitude":125.76306,
+    "gn:modification_date":"2018-04-17",
+    "gn:name":"Dasilelo",
+    "gn:timezone":"Asia/Dili",
     "iso:country":"TL",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85678985 (Manatuto), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11856535: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11856535"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895059530,
-    "wof:lastmodified":1795735210,
+    "wof:lastmodified":1795933185,
     "wof:name":"Dasilelo",
     "wof:parent_id":85678985,
     "wof:placetype":"locality",
